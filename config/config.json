@@ -1,0 +1,1 @@
+{"database": {"host": "localhost", "port": 5432, "username": "apex", "password": "monitor", "name": "apex_monitor"}, "server": {"port": 8080, "env": "development"}, "logging": {"level": "debug", "format": "json"}, "security": {"jwtSecret": "mysecretkey", "bcryptCost": 12}, "dashboard": {"title": "Apex Monitor", "description": "Modular APM dashboard"}}
